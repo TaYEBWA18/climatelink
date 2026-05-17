@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect With Us | Climate Link Uganda</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="brand" href="home_ug.html" aria-label="Climate Link Uganda home">
+                <img src="a.png" alt="Climate Link Uganda logo">
+                <span>Climate Link Uganda</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="home_ug.html"><i class="fa-solid fa-house" aria-hidden="true"></i>Home</a></li>
+                <li><a href="about-us-ug.html"><i class="fa-solid fa-circle-info" aria-hidden="true"></i>About us</a></li>
+                <li><a href="opps-and-resourses.html"><i class="fa-solid fa-seedling" aria-hidden="true"></i>Opportunities</a></li>
+                <li><a href="resources.html"><i class="fa-solid fa-book" aria-hidden="true"></i>Resources</a></li>
+                <li><a href="our-approach.html"><i class="fa-solid fa-route" aria-hidden="true"></i>Our Approach</a></li>
+                <li><a class="active" href="connect-with-us.html"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Connect</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero connect-hero">
+            <div>
+                <p class="eyebrow">Connect with us</p>
+                <h1>Reach out, partner, volunteer, or ask a question.</h1>
+            </div>
+        </section>
+
+        <section class="section contact-section">
+            <div class="contact-intro">
+                <p class="eyebrow">Contact us</p>
+                <h2>Tell us how we can work together.</h2>
+                <p>Use the form to share your message with Climate Link Uganda. We welcome youth groups, schools, partners, volunteers, and community members who want to take climate action.</p>
+                <div class="contact-details">
+                    <p><i class="fa-solid fa-at" aria-hidden="true"></i><strong>Email:</strong> climatelinkuganda@example.com</p>
+                    <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i><strong>Location:</strong> Uganda</p>
+                </div>
+            </div>
+
+            <form class="contact-form" action="mailto:climatelinkuganda@example.com" method="post" enctype="text/plain">
+                <label for="name"><i class="fa-solid fa-user" aria-hidden="true"></i>Full name</label>
+                <input id="name" name="name" type="text" placeholder="Your name" required>
+
+                <label for="email"><i class="fa-solid fa-envelope" aria-hidden="true"></i>Email address</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+                <label for="interest"><i class="fa-solid fa-list-check" aria-hidden="true"></i>I am reaching out about</label>
+                <select id="interest" name="interest" required>
+                    <option value="">Choose one</option>
+                    <option value="volunteering">Volunteering</option>
+                    <option value="partnership">Partnership</option>
+                    <option value="opportunities">Opportunities</option>
+                    <option value="school-club">School or youth club</option>
+                    <option value="general">General question</option>
+                </select>
+
+                <label for="message"><i class="fa-solid fa-message" aria-hidden="true"></i>Message</label>
+                <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+
+                <button class="button primary form-button" type="submit"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i>Send message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <h2>Climate Link Uganda</h2>
+                <p>Connecting youths, protecting climate.</p>
+            </div>
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="home_ug.html">Home</a>
+                <a href="about-us-ug.html">About</a>
+                <a href="opps-and-resourses.html">Opportunities</a>
+                <a href="resources.html">Resources</a>
+                <a href="our-approach.html">Approach</a>
+                <a href="connect-with-us.html">Connect</a>
+            </nav>
+            <div class="social-links" aria-label="Social media links">
+                <a href="https://facebook.com/" target="_blank" rel="noreferrer"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i>Facebook</a>
+                <a href="https://instagram.com/" target="_blank" rel="noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i>Instagram</a>
+                <a href="https://x.com/" target="_blank" rel="noreferrer"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i>X</a>
+                <a href="https://linkedin.com/" target="_blank" rel="noreferrer"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a>
+            </div>
+            <p class="copyright">(c) 2026 Climate Link Uganda. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
